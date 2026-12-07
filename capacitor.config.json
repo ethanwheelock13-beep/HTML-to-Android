@@ -1,0 +1,9 @@
+{
+  "appId": "com.onyxsoul.angrybirds2",
+  "appName": "Angry Birds 2",
+  "webDir": "www",
+  "backgroundColor": "#130c0c",
+  "server": {
+    "androidScheme": "https"
+  }
+}
