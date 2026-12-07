@@ -1,2 +1,5 @@
-# HTML-to-Android
-This is a "archive" of HTML5 games (various) to Android
+# Angry Birds 2
+
+Made with OnyxTouch Studio (OnyxSoul x CAT).
+
+Actions -> Build APK -> Run workflow. When it finishes, download app-debug.apk from the Releases page.
