@@ -1,5 +1,3 @@
-# Angry Birds 2
+HELLO
 
-Made with OnyxTouch Studio (OnyxSoul x CAT).
-
-Actions -> Build APK -> Run workflow. When it finishes, download app-debug.apk from the Releases page.
+this is a test for me to see if i can get some things on github running
